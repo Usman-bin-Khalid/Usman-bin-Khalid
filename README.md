@@ -1,78 +1,33 @@
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:6A11CB,100:00C6FF&height=230&section=header&text=Usman%20Khalid&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20Agentic%20Engineer&descAlignY=60" alt="Usman Khalid" width="100%" /></p>
-
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C6FF&center=true&vCenter=true&width=700&lines=Full+Stack+Web+%26+Mobile+Developer;Flutter+%7C+Next.js+%7C+NestJS+%7C+Node.js;AI+Agentic+Engineer;Agentic+Workflows+with+n8n" alt="What I do" /></p>
+<img src="./assets/hero.svg" alt="Usman Khalid, full stack developer and AI agentic engineer" width="100%" />
 
 <p align="center">
-<a href="https://www.linkedin.com/in/usmanbinkhalidpk"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:usmanbinkhalidpk@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://wa.me/923207539323"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-<img src="https://komarev.com/ghpvc/?username=Usman-bin-Khalid&style=for-the-badge&color=6A11CB" alt="Profile views" />
+<a href="https://www.linkedin.com/in/usmanbinkhalidpk"><img src="./assets/b-linkedin.svg" alt="LinkedIn" width="150" /></a>
+<a href="mailto:usmanbinkhalidpk@gmail.com"><img src="./assets/b-email.svg" alt="Email" width="150" /></a>
+<a href="https://wa.me/923207539323"><img src="./assets/b-whatsapp.svg" alt="WhatsApp" width="150" /></a>
 </p>
 
----
+I work at **App Sustain (UK-based)** and hold a **BS in Information Technology** from the University of Sargodha. I care about clean architecture, state management and performance.
 
-## 💫 About Me
+<img src="./assets/h-skills.svg" alt="Skills" width="100%" />
+<img src="./assets/skills.svg" alt="Mobile, frontend, backend, AI, data and tools" width="100%" />
 
-- 🚀 **Full Stack Developer** with **4+ years** of professional experience in web, mobile and backend
-- 🤖 **AI Agentic Engineer** building agents and automated workflows
-- 🏢 Currently at **App Sustain (UK-based)**
-- 🎓 **BS Information Technology**, University of Sargodha, Pakistan
-- 🏆 **35+ projects**: E-Commerce, FinTech, Health, News, Banking, Streaming, AI and more
-- 💡 Focused on **clean architecture, state management and performance**
-
----
-
-## 🧠 AI & Agentic Engineering
+<img src="./assets/h-work.svg" alt="Featured work" width="100%" />
 
 <p align="center">
-
-![AI Agents](https://img.shields.io/badge/AI%20Agents-6A11CB?style=for-the-badge&logo=openai&logoColor=white) ![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-
+<a href="https://github.com/Usman-bin-Khalid/Contro-Project"><img src="./assets/p-contro.svg" alt="CONTRO" width="49%" /></a>
+<a href="https://github.com/Usman-bin-Khalid/E-Shop-App-Local-Database-"><img src="./assets/p-eshop.svg" alt="E-Shop" width="49%" /></a>
+<a href="https://github.com/Usman-bin-Khalid/Covid-Tracker"><img src="./assets/p-covid.svg" alt="Covid Tracker" width="49%" /></a>
+<a href="https://github.com/Usman-bin-Khalid/News_App_Complete-Frontend-Backend-API-"><img src="./assets/p-news.svg" alt="News App" width="49%" /></a>
+<a href="https://github.com/Usman-bin-Khalid/SpotifyBackend"><img src="./assets/p-spotify.svg" alt="Spotify-style Backend" width="49%" /></a>
+<a href="https://github.com/Usman-bin-Khalid/GPA_Calculator_UOS"><img src="./assets/p-gpa.svg" alt="UOS GPA Calculator" width="49%" /></a>
 </p>
 
-## 🛠️ Tech Stack
+<img src="./assets/h-stats.svg" alt="GitHub at a glance" width="100%" />
+<img src="./assets/stats.svg" alt="GitHub statistics as of December 2026" width="100%" />
 
-### 📱 Mobile
-<p align="center"><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,androidstudio&perline=8" alt="flutter,dart,kotlin,java,androidstudio" /></p>
+<img src="./assets/h-all.svg" alt="All public repositories" width="100%" />
 
-### 🎨 Frontend
-<p align="center"><img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind,bootstrap&perline=8" alt="nextjs,react,ts,js,html,css,tailwind,bootstrap" /></p>
-
-### ⚙️ Backend
-<p align="center"><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django&perline=8" alt="nodejs,express,nestjs,python,django" /></p>
-
-### 🗄️ Database & Cloud
-<p align="center"><img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite,firebase,supabase,docker&perline=8" alt="mongodb,postgres,mysql,sqlite,firebase,supabase,docker" /></p>
-
-### 🧰 Tools
-<p align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman&perline=8" alt="git,github,vscode,postman" /></p>
-
----
-
-## 🎯 What I Build
-
-| 📱 Mobile | 🌐 Web | 🤖 AI |
-|:--:|:--:|:--:|
-| Live & video streaming | Full stack platforms | AI agents & chatbots |
-| Audio/video calling (ZegoCloud) | Admin dashboards | n8n automations |
-| Chat, dating & religious apps | REST APIs | LLM integrations |
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-<img src="./profile/stats.svg" alt="GitHub stats" height="180" />
-<img src="./profile/top-langs.svg" alt="Top languages" height="180" />
-</p>
-
-<p align="center"><img src="./profile/snake.svg" alt="Contribution snake" width="100%" /></p>
-
----
-
-## 📂 All Public Repositories
-
-<details open>
+<details>
 <summary><b>🤖 AI & Agentic (4)</b></summary>
 <br>
 
@@ -85,7 +40,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary><b>📱 Flutter & Mobile Apps (15)</b></summary>
 <br>
 
@@ -156,9 +111,3 @@
 | [Django REST Framework Course](https://github.com/Usman-bin-Khalid/Django-Rest-APIs-Complete-Course) | `Python` |
 
 </details>
-
----
-
-<p align="center"><b>⭐ Explore my repositories, and let’s build something great together!</b></p>
-
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:6A11CB,100:00C6FF&height=120&section=footer" alt="" width="100%" /></p>
