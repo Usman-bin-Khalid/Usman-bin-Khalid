@@ -1,31 +1,31 @@
-<img src="./assets/hero.svg" alt="Usman Khalid, full stack developer and AI agentic engineer" width="100%" />
+<img src="./hero.svg" alt="Usman Khalid, full stack developer and AI agentic engineer" width="100%" />
 
 <p align="center">
-<a href="https://www.linkedin.com/in/usmanbinkhalidpk"><img src="./assets/b-linkedin.svg" alt="LinkedIn" width="150" /></a>
-<a href="mailto:usmanbinkhalidpk@gmail.com"><img src="./assets/b-email.svg" alt="Email" width="150" /></a>
-<a href="https://wa.me/923207539323"><img src="./assets/b-whatsapp.svg" alt="WhatsApp" width="150" /></a>
+<a href="https://www.linkedin.com/in/usmanbinkhalidpk"><img src="./b-linkedin.svg" alt="LinkedIn" width="150" /></a>
+<a href="mailto:usmanbinkhalidpk@gmail.com"><img src="./b-email.svg" alt="Email" width="150" /></a>
+<a href="https://wa.me/923207539323"><img src="./b-whatsapp.svg" alt="WhatsApp" width="150" /></a>
 </p>
 
 I work at **App Sustain (UK-based)** and hold a **BS in Information Technology** from the University of Sargodha. I care about clean architecture, state management and performance.
 
-<img src="./assets/h-skills.svg" alt="Skills" width="100%" />
-<img src="./assets/skills.svg" alt="Mobile, frontend, backend, AI, data and tools" width="100%" />
+<img src="./h-skills.svg" alt="Skills" width="100%" />
+<img src="./skills.svg" alt="Mobile, frontend, backend, AI, data and tools" width="100%" />
 
-<img src="./assets/h-work.svg" alt="Featured work" width="100%" />
+<img src="./h-work.svg" alt="Featured work" width="100%" />
 
 <p align="center">
-<a href="https://github.com/Usman-bin-Khalid/Contro-Project"><img src="./assets/p-contro.svg" alt="CONTRO" width="49%" /></a>
-<a href="https://github.com/Usman-bin-Khalid/E-Shop-App-Local-Database-"><img src="./assets/p-eshop.svg" alt="E-Shop" width="49%" /></a>
-<a href="https://github.com/Usman-bin-Khalid/Covid-Tracker"><img src="./assets/p-covid.svg" alt="Covid Tracker" width="49%" /></a>
-<a href="https://github.com/Usman-bin-Khalid/News_App_Complete-Frontend-Backend-API-"><img src="./assets/p-news.svg" alt="News App" width="49%" /></a>
-<a href="https://github.com/Usman-bin-Khalid/SpotifyBackend"><img src="./assets/p-spotify.svg" alt="Spotify-style Backend" width="49%" /></a>
-<a href="https://github.com/Usman-bin-Khalid/GPA_Calculator_UOS"><img src="./assets/p-gpa.svg" alt="UOS GPA Calculator" width="49%" /></a>
+<a href="https://github.com/Usman-bin-Khalid/Contro-Project"><img src="./p-contro.svg" alt="CONTRO" width="49%" /></a>
+<a href="https://github.com/Usman-bin-Khalid/E-Shop-App-Local-Database-"><img src="./p-eshop.svg" alt="E-Shop" width="49%" /></a>
+<a href="https://github.com/Usman-bin-Khalid/Covid-Tracker"><img src="./p-covid.svg" alt="Covid Tracker" width="49%" /></a>
+<a href="https://github.com/Usman-bin-Khalid/News_App_Complete-Frontend-Backend-API-"><img src="./p-news.svg" alt="News App" width="49%" /></a>
+<a href="https://github.com/Usman-bin-Khalid/SpotifyBackend"><img src="./p-spotify.svg" alt="Spotify-style Backend" width="49%" /></a>
+<a href="https://github.com/Usman-bin-Khalid/GPA_Calculator_UOS"><img src="./p-gpa.svg" alt="UOS GPA Calculator" width="49%" /></a>
 </p>
 
-<img src="./assets/h-stats.svg" alt="GitHub at a glance" width="100%" />
-<img src="./assets/stats.svg" alt="GitHub statistics as of December 2026" width="100%" />
+<img src="./h-stats.svg" alt="GitHub at a glance" width="100%" />
+<img src="./stats.svg" alt="GitHub statistics as of December 2026" width="100%" />
 
-<img src="./assets/h-all.svg" alt="All public repositories" width="100%" />
+<img src="./h-all.svg" alt="All public repositories" width="100%" />
 
 <details>
 <summary><b>🤖 AI & Agentic (4)</b></summary>
