@@ -1,141 +1,165 @@
-# 👋 Hi, I'm Usman Khalid
-
-🚀 **Full Stack Flutter Developer | 4+ Years of Experience | Mobile App Specialist**
-
-I'm a passionate **Full Stack Flutter(Dart) and Node JS(Backend) developer** with **4 years of professional experience**, having delivered **35+ real-world projects** for national & international clients.
-Currently working at **App Sustain Pvt Ltd (UK-based company)**, building high-quality mobile solutions.
-
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:6A11CB,100:00C6FF&height=230&section=header&text=Usman%20Khalid&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20AI%20Agentic%20Engineer&descAlignY=60" alt="Usman Khalid" width="100%" /></p>
+ 
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00C6FF&center=true&vCenter=true&width=700&lines=Full+Stack+Web+%26+Mobile+Developer;Flutter+%7C+Next.js+%7C+NestJS+%7C+Node.js;AI+Agentic+Engineer;Agentic+Workflows+with+n8n" alt="What I do" /></p>
+ 
+<p align="center">
+<a href="https://www.linkedin.com/in/usmanbinkhalidpk"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:usmanbinkhalidpk@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://wa.me/923207539323"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+<img src="https://komarev.com/ghpvc/?username=Usman-bin-Khalid&style=for-the-badge&color=6A11CB" alt="Profile views" />
+</p>
+ 
 ---
-
-## 💼 About Me
-- 🎓 Graduated from the **University of Sargodha (UOS), Punjab, Pakistan** with a **BS in Information Technology (IT)**
-- 🌍 Open-source enthusiast — all my public repos are free to use
-- 📱 Specialized in **Flutter & Dart** for cross-platform apps
-- 🏆 Experience: 35+ projects (E-Commerce, FinTech, Health, News, Utility, Banking, Streaming, AI, Religious, and more)
-- 🤝 Worked with **national & international clients**
-- 💡 Strong focus on **clean architecture, state management, and performance**
-
+ 
+## 💫 About Me
+ 
+- 🚀 **Full Stack Developer** with **4+ years** of professional experience in web, mobile and backend
+- 🤖 **AI Agentic Engineer** building agents and automated workflows
+- 🏢 Currently at **App Sustain (UK-based)**
+- 🎓 **BS Information Technology**, University of Sargodha, Pakistan
+- 🏆 **35+ projects**: E-Commerce, FinTech, Health, News, Banking, Streaming, AI and more
+- 💡 Focused on **clean architecture, state management and performance**
+ 
 ---
-
-## 🔨 Tech & Tools
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?logo=androidstudio&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white)
-![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?logo=clickup&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?logo=canva&logoColor=white)
-
-## 📂 Featured Projects  
-Here are some of my highlighted open-source works:
-
-### 🛍️ [MyAwesomeCart](https://github.com/Usman-bin-Khalid/My-Awesome-Cart.git)  
-**Tech Stack:** Django, JavaScript, Bootstrap  
-🛒 A full-featured e-commerce website with dynamic cart, checkout system, and order tracking.
-
+ 
+## 🧠 AI & Agentic Engineering
+ 
+<p align="center">
+ 
+![AI Agents](https://img.shields.io/badge/AI%20Agents-6A11CB?style=for-the-badge&logo=openai&logoColor=white) ![Agentic Workflows](https://img.shields.io/badge/Agentic%20Workflows-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+ 
+</p>
+ 
+## 🛠️ Tech Stack
+ 
+### 📱 Mobile
+<p align="center"><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,androidstudio&perline=8" alt="flutter,dart,kotlin,java,androidstudio" /></p>
+ 
+### 🎨 Frontend
+<p align="center"><img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind,bootstrap&perline=8" alt="nextjs,react,ts,js,html,css,tailwind,bootstrap" /></p>
+ 
+### ⚙️ Backend
+<p align="center"><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django&perline=8" alt="nodejs,express,nestjs,python,django" /></p>
+ 
+### 🗄️ Database & Cloud
+<p align="center"><img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sqlite,firebase,supabase,docker&perline=8" alt="mongodb,postgres,mysql,sqlite,firebase,supabase,docker" /></p>
+ 
+### 🧰 Tools
+<p align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode,postman&perline=8" alt="git,github,vscode,postman" /></p>
+ 
 ---
-
-### 📰 [Newzler App](https://github.com/Usman-bin-Khalid/Newzler-App)  
-**Tech Stack:** Flutter, Firebase  
-🗞️ Real-time news app with onboarding screens, authentication, and user profiles.
-
+ 
+## 🎯 What I Build
+ 
+| 📱 Mobile | 🌐 Web | 🤖 AI |
+|:--:|:--:|:--:|
+| Live & video streaming | Full stack platforms | AI agents & chatbots |
+| Audio/video calling (ZegoCloud) | Admin dashboards | n8n automations |
+| Chat, dating & religious apps | REST APIs | LLM integrations |
+ 
 ---
-
-### 🦠 [Covid Tracker](https://github.com/Usman-bin-Khalid/Covid-Tracker)  
-**Tech Stack:** Flutter, REST API  
-🌍 Track global and country-wise COVID-19 statistics with live data visualization.
-
+ 
+## 📊 GitHub Analytics
+ 
+<p align="center">
+<img src="./profile/stats.svg" alt="GitHub stats" height="180" />
+<img src="./profile/top-langs.svg" alt="Top languages" height="180" />
+</p>
+ 
+<p align="center"><img src="./profile/snake.svg" alt="Contribution snake" width="100%" /></p>
+ 
 ---
-
-### 🛒 [E-Shop](https://github.com/Usman-bin-Khalid/E-Shop)  
-**Tech Stack:** Flutter, Hive, Sqflite  
-🛍️ Offline-first e-commerce mobile app featuring product management and local storage.
-
+ 
+## 📂 All Public Repositories
+ 
+<details open>
+<summary><b>🤖 AI & Agentic (4)</b></summary>
+<br>
+ 
+| Project | Tech |
+|---|---|
+| [Jarvis AI Assistant](https://github.com/Usman-bin-Khalid/Jarvis-AI-Assistant) | `TypeScript` |
+| [Jarvis Voice & Text Assistant](https://github.com/Usman-bin-Khalid/Jarvis-AI-Voice-and-Text-Assistant-Python-) | `Python` |
+| [LangChain Project](https://github.com/Usman-bin-Khalid/LangChainProject) | `Jupyter` |
+| [Spendra AI Admin Panel](https://github.com/Usman-bin-Khalid/Spendra-AI-AdminPanel) | `TypeScript` |
+ 
+</details>
+ 
+<details open>
+<summary><b>📱 Flutter & Mobile Apps (15)</b></summary>
+<br>
+ 
+| Project | Tech |
+|---|---|
+| [CONTRO – Mobile Banking](https://github.com/Usman-bin-Khalid/Contro-Project) | `Dart` |
+| [E-Shop – Offline-first Store](https://github.com/Usman-bin-Khalid/E-Shop-App-Local-Database-) | `Dart` |
+| [Newzler – News App](https://github.com/Usman-bin-Khalid/Newzler-App) | `Dart` |
+| [Covid Tracker](https://github.com/Usman-bin-Khalid/Covid-Tracker) | `Dart` |
+| [SkyCast – Weather App](https://github.com/Usman-bin-Khalid/Weather-App-With-API) | `Dart` |
+| [News App with Custom API](https://github.com/Usman-bin-Khalid/News_App_Complete-Frontend-Backend-API-) | `Full stack` |
+| [Pharmacy App](https://github.com/Usman-bin-Khalid/Pharmacy-App) | `Dart` |
+| [Google Notes](https://github.com/Usman-bin-Khalid/Google-Notes) | `Dart` |
+| [BMI App](https://github.com/Usman-bin-Khalid/BMI-App) | `Dart` |
+| [UOS GPA Calculator](https://github.com/Usman-bin-Khalid/GPA-Calculator-UOS) | `Flutter` |
+| [UOS GPA & CGPA Calculator](https://github.com/Usman-bin-Khalid/GPA_Calculator_UOS) | `Android · Java/Kotlin` |
+| [Live Chatting App](https://github.com/Usman-bin-Khalid/LiveChatingApp) | `Dart` |
+| [Voting System App](https://github.com/Usman-bin-Khalid/Voting-System-App) | `Dart` |
+| [Riverpod](https://github.com/Usman-bin-Khalid/Riverpod) | `Dart` |
+| [Riverpod State Management](https://github.com/Usman-bin-Khalid/Riverpod-Statemanagement) | `Dart` |
+ 
+</details>
+ 
+<details>
+<summary><b>⚙️ Backend & APIs (14)</b></summary>
+<br>
+ 
+| Project | Tech |
+|---|---|
+| [Spotify-inspired Backend](https://github.com/Usman-bin-Khalid/SpotifyBackend) | `Node.js` |
+| [Banking System Backend](https://github.com/Usman-bin-Khalid/BankingSystemBackend) | `JavaScript` |
+| [Stay Booking Backend](https://github.com/Usman-bin-Khalid/Stay-Booking-Backend) | `JavaScript` |
+| [Restaurant Backend](https://github.com/Usman-bin-Khalid/Restaurant-Backend) | `JavaScript` |
+| [Voting System Backend](https://github.com/Usman-bin-Khalid/VotingSystemBackend) | `JavaScript` |
+| [Live Chatting APIs](https://github.com/Usman-bin-Khalid/Live-Chating-APIs) | `JavaScript` |
+| [Login, Signup & Profile APIs](https://github.com/Usman-bin-Khalid/Login-SignUp-Profile-APIs) | `JavaScript` |
+| [Email Verification APIs](https://github.com/Usman-bin-Khalid/Node-EmailVerification-APIs) | `JavaScript` |
+| [CRUD APIs](https://github.com/Usman-bin-Khalid/Crud-Js-APIs) | `JavaScript` |
+| [Node.js APIs](https://github.com/Usman-bin-Khalid/Node-Js-APIs) | `JavaScript` |
+| [Node.js APIs for Beginners](https://github.com/Usman-bin-Khalid/Node-Js-APIs-for-Beginer) | `JavaScript` |
+| [Jest & Express Validation](https://github.com/Usman-bin-Khalid/Jest-ExpressValidation-NodeJS) | `JavaScript` |
+| [Django APIs](https://github.com/Usman-bin-Khalid/Django-APIs) | `Python` |
+| [Django Localhost APIs](https://github.com/Usman-bin-Khalid/Django-Localhost-APIs) | `Python` |
+ 
+</details>
+ 
+<details>
+<summary><b>🌐 Web (4)</b></summary>
+<br>
+ 
+| Project | Tech |
+|---|---|
+| [My Awesome Cart – E-commerce](https://github.com/Usman-bin-Khalid/My-Awesome-Cart) | `Django` |
+| [TextUtils](https://github.com/Usman-bin-Khalid/Text_Utils_Django_Website) | `Django` |
+| [iCoder Website](https://github.com/Usman-bin-Khalid/iCoder-Website-Using-BootStrap) | `Bootstrap` |
+| [Wagora Website](https://github.com/Usman-bin-Khalid/Wagora-Website) | `HTML` |
+ 
+</details>
+ 
+<details>
+<summary><b>📚 Courses & Learning (3)</b></summary>
+<br>
+ 
+| Project | Tech |
+|---|---|
+| [Node, Express & MongoDB Course](https://github.com/Usman-bin-Khalid/Complete-Course-Backend-Node-Js-Express-Js-Mongo-DB-REST-APIs) | `Node.js` |
+| [Backend Course](https://github.com/Usman-bin-Khalid/BackendCourse) | `JavaScript` |
+| [Django REST Framework Course](https://github.com/Usman-bin-Khalid/Django-Rest-APIs-Complete-Course) | `Python` |
+ 
+</details>
+ 
 ---
-
-### 💳 [CONTRO](https://github.com/Usman-bin-Khalid/CONTRO-App)  
-**Tech Stack:** Flutter, Firebase, Provider  
-🏦 A modern fintech mobile app offering digital banking and finance management features.
-
----
-
-### 💻 [iCoder Website](https://github.com/Usman-bin-Khalid/iCoder-Website-Using-BootStrap)  
-**Tech Stack:** HTML, CSS, Bootstrap  
-🧠 A responsive tech blogging website built using Bootstrap with elegant UI components.
-
----
-
-### ✍️ [TextUtils Django Web App](https://github.com/Usman-bin-Khalid/Text_Utils_Django_Website)  
-**Tech Stack:** Django, HTML, CSS  
-📝 A Django-based web app for text analysis, case conversion, and whitespace management.
-
----
-
-### 💻 [Complete Backend Course with Node.js & Express.js](https://github.com/Usman-bin-Khalid/Complete-Course-Backend-Node-Js-Express-Js-Mongo-DB-REST-APIs.git)  
-**Tech Stack:** Node.js, Express.js, MongoDB  
-📘 Comprehensive backend course with REST APIs, CRUD operations, and project-based learning.
-
----
-
-### ⚙️ [Django REST APIs Course](https://github.com/Usman-bin-Khalid/Django-Rest-APIs-Complete-Course.git)  
-**Tech Stack:** Django REST Framework  
-🧩 Learn how to build and secure APIs with Django REST Framework, including models, auth, and CRUD.
-
----
-
-### 📱 [News App in Flutter](https://github.com/Usman-bin-Khalid/News_App_Complete-Frontend-Backend-API-.git)  
-**Tech Stack:** Flutter, Node.js, REST API  
-📰 A complete Flutter news app integrated with backend APIs for live content updates.
-
----
-
-### 🤖 [Jarvis AI Voice & Text Assistant](https://github.com/Usman-bin-Khalid/Jarvis-AI-Voice-and-Text-Assistant-Python-.git)  
-**Tech Stack:** Python, Tkinter, SpeechRecognition  
-🗣️ AI assistant with voice and text commands for news, weather, and music—built using Python.
-
----
-
-### 🌦️ [Weather App](https://github.com/Usman-bin-Khalid/Weather-App-With-API.git)  
-**Tech Stack:** Flutter, REST API  
-☁️ Real-time weather app showing 24-hour forecasts, 7-day trends, wind, and humidity for all cities.
-
-
-## 📂 Other Project Categories
-Alongside the above, I’ve also built:
-- 📺 **Live Streaming Apps** (interactive video platforms)
-- 🎥 **Video Streaming Apps** (YouTube/Netflix-like)
-- 📡 **Audio & Video Calling Apps** (ZegoCloud integration)
-- 💬 **Live Chatting Apps** (real-time messaging)
-- 🤖 **AI Chatbots** (integrated with APIs & ML models)
-- 📖 **Religious Apps** (Islamic content, prayer times, Quran apps, Christian Community apps)
-- ❤️ **Dating Apps** (secure, real-time matching & chat)
-- 🌍 **Multi-category Utility Apps** (health, productivity, finance, more)
-
-👉 Explore more in my [repositories](https://github.com/Usman-bin-Khalid?tab=repositories).
-
----
-
-## 📊 GitHub Stats
-![Usman's GitHub stats](https://github-readme-stats.vercel.app/api?username=Usman-bin-Khalid&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Usman-bin-Khalid&layout=compact&theme=tokyonight)
-
----
-
-## 📫 Connect with Me
-- 💼 Company: App Sustain LLC (UK-based)
-- 📧 Email: usmanbinkhalidpk@gmail.com
-- 📱 WhatsApp: **+92 320 7539323**
-- 🌐 LinkedIn: [linkedin.com/in/usman-bin-khalid](https://www.linkedin.com/in/usmanbinkhalidpk)
-
----
-
-⭐ **All my repositories are open-source — feel free to explore, use, or contribute!**
-' in this I want in my projects add my all public repositories links and also init some time images of my stats show and sometime not show also solve this error and also in it add more images related to it 
+ 
+<p align="center"><b>⭐ Explore my repositories, and let’s build something great together!</b></p>
+ 
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:6A11CB,100:00C6FF&height=120&section=footer" alt="" width="100%" /></p>
+ 
